@@ -1,0 +1,61 @@
+{
+ "code_sha256": "f7336bb8d5744c0ed2a16044428839246aeda6379f541b1b40ece44fd865a40b",
+ "config": {
+  "certificate": "min(plan archive, type-split archive), 1-byte mode",
+  "discover_defaults": {
+   "angle_bound": 6.2932,
+   "block": 1024,
+   "blocks": 16,
+   "families": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "TL"
+   ],
+   "keepA": 4,
+   "keepB": 3,
+   "keepTL": 8,
+   "levelA": 3,
+   "margin": 0.98,
+   "max_groups": 256,
+   "max_lookup": 4096,
+   "min_run": 4.0,
+   "natural_min_len": 16,
+   "rmaps": [
+    "XOR",
+    "ZULP",
+    "SULP"
+   ],
+   "sampleA": 16384,
+   "sampleB": 65536,
+   "seg_max_frac": 0.25,
+   "t0_ops": [
+    "copy",
+    "add",
+    "sub",
+    "mul",
+    "div",
+    "muldiv",
+    "sum3",
+    "unit3"
+   ],
+   "t2_partner": true
+  },
+  "planner": "exact (branch and bound), greedy fallback above 2e6 combinations",
+  "policies": {
+   "SLR-pco": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "SLR-zstd": [
+    0,
+    1,
+    2
+   ]
+  },
+  "zstd_level": 9
+ }
+}

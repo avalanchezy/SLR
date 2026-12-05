@@ -1,0 +1,32 @@
+{
+ "source": {
+  "dataset": "nuscenes",
+  "kind": "manual control: fixed-x collinear predictor (XOR residual) in SLR layout",
+  "discovered": false,
+  "relation": "vy_comp(9) = cast_f32((f64(vx_comp(8)) * f64(y(1))) / f64(x(0))); nonfinite -> +0 (anchor vx_comp, x is the fixed denominator)",
+  "residual": "XOR only; same predictor as nuscenes_radial.json, which also allows ZULP/SULP",
+  "layout": "SLR1 container with every other field (incl. the anchor vx_comp) on its SLR-L1 root route (run_slr.py program mode, no discovery); the planner may keep vy_comp as a root if the arc does not pay",
+  "config": "slr-collinear-pco",
+  "files": 0
+ },
+ "program": {
+  "9": [
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     8,
+     1,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "XOR",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+[package]
+name = "slr_pco_ffi"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+# Pinned to the exact pco version compiled into the Python wheel pcodec 1.0.4
+pco = "=1.0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

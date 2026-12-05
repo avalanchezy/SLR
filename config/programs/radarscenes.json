@@ -1,0 +1,260 @@
+{
+ "source": {
+  "dataset": "radarscenes",
+  "split": "fit",
+  "config": "slr-pco",
+  "files": 15
+ },
+ "program": {
+  "5": [
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "scalar",
+    "par": [
+     6,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 5,
+    "count": 9
+   },
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "scalar",
+    "par": [
+     6,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     1
+    ],
+    "tgt": 5,
+    "count": 1
+   },
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "scalar",
+    "par": [
+     6,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 5,
+    "count": 1
+   }
+  ],
+  "6": [
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "scalar",
+    "par": [
+     5,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 6,
+    "count": 3
+   },
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "scalar",
+    "par": [
+     5,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     1
+    ],
+    "tgt": 6,
+    "count": 1
+   }
+  ],
+  "7": [
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "polar",
+    "par": [
+     2,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "group",
+     1
+    ],
+    "tgt": 7,
+    "count": 15
+   }
+  ],
+  "8": [
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "polar",
+    "par": [
+     2,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "group",
+     1
+    ],
+    "tgt": 8,
+    "count": 11
+   },
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "polar",
+    "par": [
+     2,
+     3
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "group",
+     1
+    ],
+    "tgt": 8,
+    "count": 4
+   }
+  ],
+  "9": [
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     7,
+     8
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 9,
+    "count": 7
+   },
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     8,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 9,
+    "count": 2
+   },
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     8,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 9,
+    "count": 2
+   }
+  ],
+  "10": [
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     7,
+     8
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 10,
+    "count": 7
+   },
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     8,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     0
+    ],
+    "tgt": 10,
+    "count": 4
+   },
+   {
+    "fam": "T1",
+    "fit": null,
+    "op": "aff",
+    "par": [
+     8,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "run",
+     1
+    ],
+    "tgt": 10,
+    "count": 1
+   }
+  ]
+ }
+}

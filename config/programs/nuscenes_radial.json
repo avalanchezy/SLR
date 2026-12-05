@@ -1,0 +1,64 @@
+{
+ "source": {
+  "dataset": "nuscenes",
+  "kind": "manual control: fixed-x radial collinear predictor in SLR layout",
+  "discovered": false,
+  "relation": "vy_comp(9) = cast_f32((f64(vx_comp(8)) * f64(y(1))) / f64(x(0))); nonfinite -> +0 (T0 muldiv, frozen kernel)",
+  "residual": "one instance per SLR residual map {XOR, ZULP, SULP} (frozen discover.DEFAULT rmaps); the exact planner keeps the cheapest per file, as SLR stage C does for its own arcs",
+  "layout": "SLR1 container with every other field on its SLR-L1 root route (run_slr.py program mode, no discovery); the planner may keep vy_comp as a root if no arc pays",
+  "config": "slr-radial-pco",
+  "files": 0
+ },
+ "program": {
+  "9": [
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     8,
+     1,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "XOR",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     8,
+     1,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     8,
+     1,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9
+   }
+  ]
+ }
+}

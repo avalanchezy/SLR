@@ -1,0 +1,81 @@
+{
+ "source": {
+  "dataset": "imu",
+  "split": "fit3",
+  "config": "slr-pco",
+  "files": 3
+ },
+ "program": {
+  "4": [
+   {
+    "fam": "T3",
+    "fit": null,
+    "op": "harm",
+    "par": [
+     7
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "block",
+     1024
+    ],
+    "tgt": 4,
+    "count": 1
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "unit3",
+    "par": [
+     5,
+     7,
+     6
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 4,
+    "count": 1
+   }
+  ],
+  "6": [
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "unit3",
+    "par": [
+     7,
+     4,
+     5
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 6,
+    "count": 1
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "unit3",
+    "par": [
+     5,
+     4,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "SULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 6,
+    "count": 1
+   }
+  ]
+ }
+}

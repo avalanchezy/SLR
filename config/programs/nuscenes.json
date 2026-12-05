@@ -1,0 +1,458 @@
+{
+ "source": {
+  "dataset": "nuscenes",
+  "split": "development",
+  "config": "slr-pco",
+  "files": 100
+ },
+ "program": {
+  "3": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     6,
+     11
+    ],
+    "tgt": 3,
+    "count": 19
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     11,
+     17
+    ],
+    "tgt": 3,
+    "count": 19
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     17,
+     11
+    ],
+    "tgt": 3,
+    "count": 10
+   }
+  ],
+  "8": [
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     9,
+     0,
+     1
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 8,
+    "count": 20
+   },
+   {
+    "fam": "T2",
+    "fit": null,
+    "op": "proj",
+    "par": [
+     0,
+     1,
+     6,
+     7
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "frame"
+    ],
+    "tgt": 8,
+    "count": 19
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     0,
+     9,
+     1
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 8,
+    "count": 17
+   }
+  ],
+  "9": [
+   {
+    "fam": "T2",
+    "fit": 8,
+    "op": "proj",
+    "par": [
+     1,
+     0,
+     7,
+     6
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "frame"
+    ],
+    "tgt": 9,
+    "count": 26
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     1,
+     8,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9,
+    "count": 16
+   },
+   {
+    "fam": "T0",
+    "fit": null,
+    "op": "muldiv",
+    "par": [
+     8,
+     1,
+     0
+    ],
+    "prec": "f32",
+    "rmap": "ZULP",
+    "seg": [
+     "none"
+    ],
+    "tgt": 9,
+    "count": 14
+   }
+  ],
+  "10": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "group",
+     15
+    ],
+    "tgt": 10,
+    "count": 13
+   }
+  ],
+  "11": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     17,
+     14
+    ],
+    "tgt": 11,
+    "count": 35
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     14,
+     17
+    ],
+    "tgt": 11,
+    "count": 30
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     6,
+     14
+    ],
+    "tgt": 11,
+    "count": 13
+   }
+  ],
+  "12": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "groupn",
+     13,
+     16
+    ],
+    "tgt": 12,
+    "count": 24
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "groupn",
+     16,
+     13
+    ],
+    "tgt": 12,
+    "count": 22
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "groupn",
+     4,
+     13
+    ],
+    "tgt": 12,
+    "count": 7
+   }
+  ],
+  "13": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "group",
+     17
+    ],
+    "tgt": 13,
+    "count": 11
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "groupn",
+     12,
+     15
+    ],
+    "tgt": 13,
+    "count": 11
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "groupn",
+     11,
+     12
+    ],
+    "tgt": 13,
+    "count": 9
+   }
+  ],
+  "15": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     17,
+     14
+    ],
+    "tgt": 15,
+    "count": 48
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     14,
+     17
+    ],
+    "tgt": 15,
+    "count": 40
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "group",
+     14
+    ],
+    "tgt": 15,
+    "count": 5
+   }
+  ],
+  "16": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     6,
+     3
+    ],
+    "tgt": 16,
+    "count": 37
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     14,
+     17
+    ],
+    "tgt": 16,
+    "count": 18
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "XOR",
+    "seg": [
+     "groupn",
+     17,
+     14
+    ],
+    "tgt": 16,
+    "count": 14
+   }
+  ],
+  "17": [
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "group",
+     12
+    ],
+    "tgt": 17,
+    "count": 47
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "group",
+     13
+    ],
+    "tgt": 17,
+    "count": 28
+   },
+   {
+    "fam": "TL",
+    "fit": null,
+    "op": "lookup",
+    "par": [],
+    "prec": "native",
+    "rmap": "ZINT",
+    "seg": [
+     "group",
+     3
+    ],
+    "tgt": 17,
+    "count": 15
+   }
+  ]
+ }
+}

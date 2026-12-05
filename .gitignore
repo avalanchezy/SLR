@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# C / C++ / Rust build artifacts
+c/build/
+c/build_negctl/
+cpp/build/
+cpp/build_dec/
+cpp/pco_ffi/target/
+bench/java/build/
+bench/native/build/
+*.o
+*.a
+*.so
+*.exe
+
+# Local datasets, archives, logs, and scratch outputs
+data/
+data_derived/
+results/
+results_cpp/
+third_party/
+envs/
+logs/
+work/
+*.slr
+*.slrt
+*.prog
+*.jsonl
+*.partial
